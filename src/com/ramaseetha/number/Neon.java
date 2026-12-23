@@ -1,4 +1,4 @@
-package com.ramaseeths.numbers;
+package com.ramaseetha.number;
 //A number is Neon if the sum of the digits of its square equals the original number.
 public class Neon {
 

@@ -1,4 +1,4 @@
-package com.ramaseeths.numbers;
+package com.ramaseetha.number;
 //A number whose square ends with the same digits as the original number.
 public class Automorphic {
 

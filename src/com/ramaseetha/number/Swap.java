@@ -1,4 +1,4 @@
-package com.ramaseeths.numbers;
+package com.ramaseetha.number;
 
 public class Swap {
 
